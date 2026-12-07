@@ -1,0 +1,69 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 2.25rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-radius: 6px;
+  transition: var(--transition);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid transparent;
+  gap: 0.5rem;
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Primary Variant */
+.primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  box-shadow: 0 4px 15px rgba(109, 31, 31, 0.15);
+}
+
+.primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+  box-shadow: 0 6px 20px rgba(109, 31, 31, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Secondary Variant (Outline) */
+.secondary {
+  background-color: transparent;
+  border-color: var(--color-secondary-text);
+  color: var(--color-secondary-text);
+}
+
+/* Secondary Hover uses subtle fill */
+.secondary:hover:not(:disabled) {
+  background-color: rgba(109, 31, 31, 0.05);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+/* Tertiary Variant (White background, used in Welcome section) */
+.tertiary {
+  background-color: var(--color-white);
+  border-color: #cac1b7;
+  color: var(--color-secondary-text);
+}
+
+.tertiary:hover:not(:disabled) {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  transform: translateY(-2px);
+}
